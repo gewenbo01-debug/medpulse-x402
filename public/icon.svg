@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#061419" />
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#14b8a6" stroke-width="2.5" />
+  <path d="M12 34 H22 L27 18 L34 44 L39 28 L44 34 H52" fill="none" stroke="#2dd4bf" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="52" cy="34" r="3.2" fill="#38bdf8" />
+  <text x="32" y="55" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#99f6e4">MED·402</text>
+</svg>

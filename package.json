@@ -1,0 +1,28 @@
+{
+  "name": "medpulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key US Healthcare Provider NPI Registry (CMS NPPES v2.1 + ISO Luhn validation), OpenFDA Drug Labels/Recalls/FAERS Adverse Events & ClinicalTrials.gov v2 API via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "medpulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "npi",
+    "nppes",
+    "openfda",
+    "clinicaltrials",
+    "healthcare",
+    "biotech",
+    "fda-recalls",
+    "ai-agent",
+    "mcp",
+    "x402",
+    "usdc"
+  ],
+  "license": "MIT"
+}
