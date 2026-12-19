@@ -116,6 +116,20 @@ test("HTTP router serves HTML/discovery/402-first/MCP endpoints cleanly", async 
       assert.ok(body.extensions?.bazaar?.discoverable);
     }
 
+    const previewFdaBad = await fetch(`${base}/api/preview`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ mode: "fda", fdaMode: "bogus" }),
+    });
+    assert.equal(previewFdaBad.status, 400);
+
+    const previewNpiBad = await fetch(`${base}/api/preview`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ mode: "npi", number: "1003000127" }),
+    });
+    assert.equal(previewNpiBad.status, 400);
+
     const mcpList = await fetch(`${base}/mcp`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },

@@ -311,9 +311,10 @@ export async function routeRequest(req, res) {
       const body = await readJsonBody(req);
       const mode = body.mode || "npi";
       if (mode === "fda") {
-        const chk = validateFdaParams(body);
+        const fdaParams = { ...body, mode: body.fdaMode || "all" };
+        const chk = validateFdaParams(fdaParams);
         if (!chk.ok) return sendJson(req, res, 400, { error: chk.error });
-        return sendJson(req, res, 200, await runFdaLookup(body));
+        return sendJson(req, res, 200, await runFdaLookup(fdaParams));
       }
       if (mode === "trials") {
         const chk = validateTrialsParams(body);

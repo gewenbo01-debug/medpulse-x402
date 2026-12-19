@@ -201,10 +201,8 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
           operationId: "lookupUsNpiProviders",
           summary: "US CMS NPPES v2.1 Healthcare Provider & Dental Lookup ($0.002 Base USDC)",
           "x-payment-info": {
-            price: "0.002",
-            currency: "USDC",
-            network: "eip155:8453",
-            payTo: PAY_TO_ADDRESS,
+            protocols: [{ x402: { network: "eip155:8453", asset: "USDC" } }],
+            price: { mode: "fixed", amount: "0.002", currency: "USD" },
           },
           parameters: [
             { name: "number", in: "query", schema: { type: "string", default: DEFAULT_NPI } },
@@ -228,10 +226,8 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
           operationId: "lookupOpenFdaDrugSafety",
           summary: "OpenFDA Drug Labels, Recalls & FAERS Adverse Events ($0.002 Base USDC)",
           "x-payment-info": {
-            price: "0.002",
-            currency: "USDC",
-            network: "eip155:8453",
-            payTo: PAY_TO_ADDRESS,
+            protocols: [{ x402: { network: "eip155:8453", asset: "USDC" } }],
+            price: { mode: "fixed", amount: "0.002", currency: "USD" },
           },
           parameters: [
             { name: "drug", in: "query", schema: { type: "string", default: DEFAULT_DRUG } },
@@ -253,10 +249,8 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
           operationId: "searchClinicalTrialsV2",
           summary: "NIH ClinicalTrials.gov v2 Biotech Pipeline Search ($0.003 Base USDC)",
           "x-payment-info": {
-            price: "0.003",
-            currency: "USDC",
-            network: "eip155:8453",
-            payTo: PAY_TO_ADDRESS,
+            protocols: [{ x402: { network: "eip155:8453", asset: "USDC" } }],
+            price: { mode: "fixed", amount: "0.003", currency: "USD" },
           },
           parameters: [
             { name: "condition", in: "query", schema: { type: "string", default: DEFAULT_CONDITION } },
