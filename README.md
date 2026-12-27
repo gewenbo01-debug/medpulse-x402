@@ -2,6 +2,8 @@
 
 [![MedPulse x402 Badge](https://med.psyverse.fun/badge.svg)](https://med.psyverse.fun)
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/medpulse-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/medpulse-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-medpulse-x402-7a2aaa38/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-medpulse-x402-7a2aaa38)
+
 
 Zero-API-key US Healthcare Provider NPI Registry (CMS NPPES v2.1 + exact ISO/IEC 7812 Luhn `80840` validation), OpenFDA Drug Labels/Recalls/FAERS Adverse Events, and NIH ClinicalTrials.gov v2 Biotech Pipeline API via Base USDC **x402** and **MCP** (`Streamable HTTP` + local `stdio`).
 
